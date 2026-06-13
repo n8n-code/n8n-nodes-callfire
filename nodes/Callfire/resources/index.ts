@@ -1,0 +1,11 @@
+export { callsDescription } from './calls';
+export { campaignsDescription } from './campaigns';
+export { contactsDescription } from './contacts';
+export { keywordsDescription } from './keywords';
+export { meDescription } from './me';
+export { mediaDescription } from './media';
+export { numbersDescription } from './numbers';
+export { ordersDescription } from './orders';
+export { reportsDescription } from './reports';
+export { textsDescription } from './texts';
+export { webhooksDescription } from './webhooks';
